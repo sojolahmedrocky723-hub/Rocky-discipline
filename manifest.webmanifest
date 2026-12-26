@@ -1,0 +1,9 @@
+{
+  "name": "ROCKY Discipline OS",
+  "short_name": "ROCKY",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#10131f",
+  "description": "A personal daily discipline tracker"
+}
